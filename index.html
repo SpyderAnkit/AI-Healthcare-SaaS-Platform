@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online HealthCare</title>
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-eOJMYsd53ii+scO/bJGFsiCZc+5NDVN2yr8+0RDqr0Ql0h+rP48ckxlpbzKgwra6"
+      crossorigin="anonymous"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=Amatic+SC:wght@700&display=swap" rel="stylesheet">
+    <script
+      src="https://kit.fontawesome.com/8a3d976fe3.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+
+<!--Navbar Section-->
+
+    <nav id="navbar">
+      <span id="logo">
+        <img src="images/logo.svg" alt="" />
+      </span>
+      <ul>
+        <li class="item"><a href="#home">HOME <i class="fa fa-home"></i></a></li>
+        <li class="item"><a href="#about">ABOUT <i class="fa fa-group"></i></a></li>
+        <li class="item"><a href="#services-container">SERVICES <i class="fa fa-medkit"></i></a></li>
+        <li class="item"><a href="#symptom-checker">AI CHECKER <i class="fa fa-magic"></i></a></li>
+        <li class="item"><a href="#donate-us">DONATE <i class="fa fa-heart"></i></a></li>
+        <li class="item"><a href="#gallery">GALLERY <i class="fa fa-camera"></i></a></li>
+        <li class="item"><a href="#contact-us">CONTACT US <i class="fa fa-phone"></i></a></li>
+      </ul>
+    </nav>
+
+<!--Home Section-->
+
+    <section id="home">
+      <h1 class="h-primary">HEALING STARTS HERE <i class="fa fa-heartbeat"></i></h1>
+      <p>Your health and healing is our top most priority!</p>
+      <form class="searchbar" action="#">
+                <input id="searchbar"
+                type="text"
+                    placeholder=" Search for doctors online!"
+                    name="search">
+                <button>
+                    <i class="fa fa-search"
+                        style="font-size: 18px;">
+                    </i>
+                </button>
+            </form>
+      <button
+        type="button"
+        class="btn-hero"
+        onclick="bookAppointment()"
+      >
+        Book your appointment with our doctors now!
+      </button>     
+    </section>
+
+<!--About Section-->
+
+    <section id="about">
+      <h1 class="h-primary center">ABOUT US</h1>
+      <div class="about1">
+        <h1 class="about-head">MISSION</h1>
+        <p class="about-para">
+          Our mission is to provide accurate and up-to-date health information
+          and connect patients with the best healthcare providers.
+        </p>
+        <div class="row">
+          <div class="col-sm-6 mb-3 mb-sm-0">
+            <div class="card">
+              <div class="card-body">
+                <h5 class="card-title">EXPERTISE</h5>
+                <p class="card-text">
+                  Our professionals typically have undergone extensive training
+                  and education to gain the knowledge and skills necessary to
+                  provide quality care to their patients.
+                </p>
+                <button href="#" class="button">
+                  <span>Click here to read more</span>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="card">
+              <div class="card-body">
+                <h5 class="card-title">PATIENT-CENTERED CARE</h5>
+                <p class="card-text">
+                  Our commitment to patient-centered care is paramount. We
+                  strive to put preferences of our patients at the forefront of
+                  everything we do, from the design of our website to the
+                  delivery of our services.
+                </p>
+                <button href="#" class="button">
+                  <span>Click here to read more</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-sm-6 mb-3 mb-sm-0">
+            <div class="card">
+              <div class="card-body">
+                <h5 class="card-title">HIGH QUALITY CARE REMOTELY</h5>
+                <p class="card-text">
+                  We make use of several technology and tools to deliver high
+                  quality services to our patients to give them a wonderful
+                  medical experience.
+                </p>
+                <button href="#" class="button">
+                  <span>Click here to read more</span>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="card">
+              <div class="card-body">
+                <h5 class="card-title">VALUES</h5>
+                <p class="card-text">
+                  We believe that everyone deserves access to quality healthcare
+                  and are committed to providing inclusive and equitable care
+                  for all.
+                </p>
+                <button href="#" class="button">
+                  <span>Click here to read more</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<!--Services Section-->
+
+    <section id="services-container">
+      <h1 class="h-primary center">WHY CHOOSE US</h1>
+      <div
+        id="carouselExample"
+        class="carousel slide carousel-fade"
+        data-bs-ride="carousel"
+      >
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#carouselExample"
+            data-bs-slide-to="0"
+            class="active"
+            aria-current="true"
+            aria-label="Slide 1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExample"
+            data-bs-slide-to="1"
+            aria-label="Slide 2"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExample"
+            data-bs-slide-to="2"
+            aria-label="Slide 3"
+          ></button>
+        </div>
+        <div class="carousel-inner my-inner">
+          <div class="carousel-item active">
+            <div class="carousel-caption d-none d-md-block">
+              <span class="bold">ONLINE DIAGNOSIS AND TREATMENT</span>
+              <p>
+                We provide artificial intelligence to diagnose & provide
+                treatment.
+              </p>
+            </div>
+            <img src="images/medication.jpg" class="d-block w-100" alt="..." />
+          </div>
+          <div class="carousel-item">
+            <img src="images/pharmacy.jpg" class="d-block w-100" alt="..." />
+            <div class="carousel-caption d-none d-md-block">
+              <span class="bold">ONLINE PHARMACY SERVICES</span>
+              <p>
+                You can order medications and have them delivered to their
+                doorstep.
+              </p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="images/mental-health.jpg" class="d-block w-100" alt="..." />
+            <div class="carousel-caption d-none d-md-block">
+              <span class="bold">MENTAL HEALTH SUPPORT</span>
+              <p>
+                Online counselling and therapy are available for mental health
+                issues.
+              </p>
+            </div>
+          </div>
+        </div>
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carouselExample"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#carouselExample"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+      <!--Bootstrap script-->
+      <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-JEW9xMcG8R+pH31jmWH6WWP0WintQrMb4s7ZOdauHnUtxwoG2vI5DkLtS3qm9Ekf"
+        crossorigin="anonymous"
+      ></script>
+    </section>
+
+<!--AI Symptom Checker Section-->
+
+    <section id="symptom-checker">
+      <h1 class="h-primary center">AI SYMPTOM CHECKER</h1>
+      
+      <div class="symptom-checker-wrapper">
+        <div class="symptom-checker-grid">
+          
+          <!-- Left Panel: Input Area -->
+          <div class="checker-panel input-panel">
+            <div class="panel-header">
+              <h2 class="panel-title">Describe Your Symptoms <i class="fa fa-magic"></i></h2>
+              <button type="button" id="api-settings-btn" class="settings-btn" title="AI Configuration">
+                <i class="fa fa-cog"></i>
+              </button>
+            </div>
+            
+            <p class="panel-description">
+              Describe how you feel in detail. Use natural language, select suggestion chips, or click the microphone to speak.
+            </p>
+            
+            <!-- Suggestions Chips -->
+            <div class="suggestions-container">
+              <span class="suggestions-label">Quick Symptoms:</span>
+              <div class="symptom-chips">
+                <button type="button" class="symptom-chip" data-symptom="Fever">Fever</button>
+                <button type="button" class="symptom-chip" data-symptom="Headache">Headache</button>
+                <button type="button" class="symptom-chip" data-symptom="Chest pain">Chest pain</button>
+                <button type="button" class="symptom-chip" data-symptom="Cough">Cough</button>
+                <button type="button" class="symptom-chip" data-symptom="Fatigue">Fatigue</button>
+                <button type="button" class="symptom-chip" data-symptom="Shortness of breath">Shortness of breath</button>
+              </div>
+            </div>
+            
+            <!-- Textarea box with floating Voice controls -->
+            <div class="input-textarea-wrapper">
+              <textarea 
+                id="symptom-input" 
+                placeholder="How are you feeling today? e.g. I have had a mild fever and headache since yesterday afternoon..." 
+                rows="6"
+              ></textarea>
+              
+              <div class="input-controls">
+                <!-- Voice feedback waveform -->
+                <div class="voice-wave-container" id="voice-wave">
+                  <span class="wave-bar bar-1"></span>
+                  <span class="wave-bar bar-2"></span>
+                  <span class="wave-bar bar-3"></span>
+                  <span class="wave-bar bar-4"></span>
+                  <span class="wave-bar bar-5"></span>
+                </div>
+                
+                <button type="button" id="mic-btn" class="mic-btn" title="Click to speak">
+                  <i class="fa fa-microphone"></i>
+                </button>
+              </div>
+            </div>
+            
+            <button type="button" id="analyze-btn" class="btn-analyze">
+              <span>Analyze Symptoms with AI</span> <i class="fa fa-circle-o-notch fa-spin btn-spinner d-none"></i>
+            </button>
+          </div>
+          
+          <!-- Right Panel: AI Diagnosis Display -->
+          <div class="checker-panel output-panel">
+            
+            <!-- State 1: Welcome/Ready Display -->
+            <div id="output-welcome" class="output-state">
+              <div class="welcome-pulse-circle">
+                <i class="fa fa-heartbeat animate-pulse-icon"></i>
+              </div>
+              <h3 class="state-title">AI Diagnostics Ready</h3>
+              <p class="state-text">
+                Input your symptoms on the left and click "Analyze" to run our real-time smart clinical diagnostic assessment.
+              </p>
+            </div>
+            
+            <!-- State 2: Clinical Loading Shimmers -->
+            <div id="output-loading" class="output-state d-none">
+              <div class="loading-stages">
+                <div class="loading-stage active" id="stage-1">
+                  <i class="fa fa-circle-o-notch fa-spin"></i> Parsing symptom input...
+                </div>
+                <div class="loading-stage" id="stage-2">
+                  <i class="fa fa-circle-o-notch fa-spin"></i> Evaluating clinical safety guidelines...
+                </div>
+                <div class="loading-stage" id="stage-3">
+                  <i class="fa fa-circle-o-notch fa-spin"></i> Consulting AI neural network...
+                </div>
+              </div>
+              
+              <div class="shimmer-card">
+                <div class="shimmer-bar header-shimmer"></div>
+                <div class="shimmer-bar body-shimmer-1"></div>
+                <div class="shimmer-bar body-shimmer-2"></div>
+                <div class="shimmer-bar body-shimmer-3"></div>
+              </div>
+            </div>
+            
+            <!-- State 3: Diagnostic Results Screen -->
+            <div id="output-results" class="output-state d-none">
+              
+              <!-- 3.1: Pulsing Emergency Card (Rose glow) -->
+              <div id="emergency-alert-card" class="emergency-card d-none">
+                <div class="emergency-header">
+                  <i class="fa fa-exclamation-triangle pulse-triangle"></i>
+                  <h4>EMERGENCY WARNING</h4>
+                </div>
+                <p>🚨 Serious emergency-level symptoms detected (such as chest pain or breathing difficulty). Please seek immediate, professional emergency medical attention.</p>
+              </div>
+              
+              <div class="results-header">
+                <h3 class="results-title">Analysis Completed</h3>
+                <div class="severity-box">
+                  <span class="severity-label">Severity Level:</span>
+                  <span id="severity-indicator" class="severity-badge sev-low">Low</span>
+                </div>
+              </div>
+              
+              <!-- Severity Progress Bar -->
+              <div class="severity-progress-wrapper">
+                <div class="severity-progress-track">
+                  <div id="severity-progress-fill" class="severity-progress-fill" style="width: 20%;"></div>
+                </div>
+              </div>
+              
+              <!-- suspected conditions and specialist grid -->
+              <div class="results-grid">
+                
+                <div class="result-block block-conditions">
+                  <h5 class="block-title"><i class="fa fa-stethoscope"></i> Suspected Conditions</h5>
+                  <div id="suspected-conditions-list" class="conditions-tags">
+                    <!-- Dynamic capsules -->
+                  </div>
+                </div>
+                
+                <div class="result-block block-specialist">
+                  <h5 class="block-title"><i class="fa fa-user-md"></i> Recommended Specialist</h5>
+                  <div class="specialist-badge">
+                    <span id="recommended-specialist-text">General Physician</span>
+                  </div>
+                  <div class="specialist-action-wrapper">
+                    <button type="button" class="btn-card-action" onclick="bookAppointment()">
+                      <i class="fa fa-calendar"></i> Book Appointment Now
+                    </button>
+                  </div>
+                </div>
+                
+              </div>
+              
+              <!-- Basic precautions column -->
+              <div class="result-block block-precautions">
+                <h5 class="block-title"><i class="fa fa-shield"></i> Recommended Precautions</h5>
+                <ul id="precautions-list" class="precautions-list-items">
+                  <!-- Checkbox lists -->
+                </ul>
+              </div>
+              
+              <!-- Medical disclaimer -->
+              <p class="medical-disclaimer">
+                <strong>Disclaimer:</strong> This AI-generated symptom analysis is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified health practitioner.
+              </p>
+              
+            </div>
+            
+          </div>
+        </div>
+      </div>
+      
+      <!-- Secure client-side settings Modal overlay -->
+      <div id="api-modal-overlay" class="modal-overlay d-none">
+        <div class="settings-modal-card">
+          <div class="modal-header">
+            <h3><i class="fa fa-key"></i> Gemini API Configuration</h3>
+            <button type="button" id="close-modal-btn" class="close-btn">&times;</button>
+          </div>
+          <div class="modal-body">
+            <p>Paste your Google Gemini API Key below to enable live, state-of-the-art AI symptom analysis inside your browser. Your key is stored safely in local memory and is never shared.</p>
+            
+            <div class="form-group">
+              <label for="gemini-api-key">Gemini API Key:</label>
+              <input type="password" id="gemini-api-key" placeholder="Enter AIzaSy... API key" />
+            </div>
+            
+            <div class="api-status-message" id="api-status-msg">
+              <!-- status indicators -->
+            </div>
+            
+            <div class="modal-actions">
+              <button type="button" id="clear-api-key-btn" class="btn-modal btn-clear">Clear Key</button>
+              <button type="button" id="save-api-key-btn" class="btn-modal btn-save">Save & Connect</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<!--Donation section-->
+
+    <section id="donate-us">
+      <h1 class="h-primary center">DONATE US</h1>
+      <div class="donate1">
+        <p class="donate-para title-large">Your support makes a huge difference</p>
+        <button type="button" class="button btn-donate-main" onclick="donateUs()">
+          <span>Donate now</span>
+        </button>
+        <div class="row justify-content-center gap-4">
+          <div class="col-12 col-md-3 mb-3 mb-md-0 d-flex justify-content-center">
+            <div class="card donate-card donate2">
+              <div class="card-body">
+                <h5 class="card-title">$55</h5>
+                <p class="card-text">
+                  You can give a premature baby a fighting chance at life, by helping to buy life-saving equipment for our Newborn Intensive Care Unit.
+                </p>
+                <button type="button" class="button" onclick="donate55()">
+                  <span>Donate here!</span>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-3 mb-3 mb-md-0 d-flex justify-content-center">
+            <div class="card donate-card donate2">
+              <div class="card-body">
+                <h5 class="card-title">$100</h5>
+                <p class="card-text">
+                  You can help fund education programs to overcome challenges associated with problematic menopausal symptoms and incontinence.
+                </p>
+                <button type="button" class="button" onclick="donate100()">
+                  <span>Donate here!</span>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-3 mb-3 mb-md-0 d-flex justify-content-center">
+            <div class="card donate-card donate2">
+              <div class="card-body">
+                <h5 class="card-title">$250</h5>
+                <p class="card-text">
+                 You can provide a researcher with the tools to help them develop life-changing treatments for women and babies in our care.
+                </p>
+                <button type="button" class="button" onclick="donate250()">
+                  <span>Donate here!</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="donate-para title-medium">Donate over the phone</p>
+        <p class="donate-para text-small">If you’d prefer not to donate online, please call us on +91 7007980185 to donate over the phone or for direct deposit details.</p>
+
+      </div>     
+    </section>
+
+<!--Gallery Section-->
+
+    <section id="gallery">
+      <h1 class="h-primary center">GALLERY</h1>
+      <div
+        id="carouselExampleSlidesOnly"
+        class="carousel slide"
+        data-bs-ride="carousel"
+      >
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="images/1.jpg" class="d-block w-100" alt="..." />
+          </div>
+          <div class="carousel-item">
+            <img src="images/2.jpg" class="d-block w-100" alt="..." />
+          </div>
+          <div class="carousel-item">
+            <img src="images/3.jpg" class="d-block w-100" alt="..." />
+          </div>
+          <div class="carousel-item">
+            <img src="images/4.jpg" class="d-block w-100" alt="..." />
+          </div>
+          <div class="carousel-item">
+            <img src="images/5.jpg" class="d-block w-100" alt="..." />
+          </div>
+          <div class="carousel-item">
+            <img src="images/6.jpg" class="d-block w-100" alt="..." />
+          </div>
+          <div class="carousel-item">
+            <img src="images/7.jpg" class="d-block w-100" alt="..." />
+          </div>
+        </div>
+      </div>
+    </section>
+    
+<!--Contact-us Section-->
+
+    <section id="contact-us">
+      <h1 class="h-primary center">CONTACT US</h1>
+      <div id="contact-box">
+        <form class="contactbutton" action="">
+          <div class="form-group">
+            <label for="name">Name: </label>
+            <input
+              type="text"
+              name="name"
+              id="name"
+              placeholder="Please enter your name"
+            />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address: </label>
+            <input
+              type="email"
+              name="email"
+              id="email"
+              placeholder="Please enter your email address"
+            />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number: </label>
+            <input
+              type="text" max="10"
+              name="phone"
+              id="phone"
+              placeholder="Please enter your phone number"
+            />
+          </div>
+          <div class="form-group">
+            <label for="message">Send us a message: </label>
+            <textarea
+              name="message"
+              id="message"
+              cols="30"
+              rows="10"
+              placeholder="Type here..."
+            ></textarea>
+          </div>
+          <button type="button" onclick="submitButton()" class="submit">Submit</button>
+        </form>  
+      </div>
+    </section>
+
+<!--Footer Section-->
+
+    <footer class="site-footer">
+      <div class="footer-container">
+        <!-- Brand column -->
+        <div class="footer-column brand-col">
+          <div class="footer-logo">
+            <img src="images/logo.svg" alt="Online Healthcare Logo" />
+          </div>
+          <p class="brand-tagline">Your health and healing is our top most priority! Connecting you with world-class clinical care and modern diagnostics remotely.</p>
+        </div>
+        
+        <!-- Navigation Links column -->
+        <div class="footer-column links-col">
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services-container">Services</a></li>
+            <li><a href="#donate-us">Donate Us</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact-us">Contact Us</a></li>
+          </ul>
+        </div>
+        
+        <!-- Contact details column -->
+        <div class="footer-column contact-col">
+          <h4 class="footer-heading">Get in Touch</h4>
+          <ul class="footer-contact-info">
+            <li><i class="fa fa-envelope"></i> <a href="mailto:ankittiwaritt301@gmail.com">ankittiwaritt301@gmail.com</a></li>
+            <li><i class="fa fa-phone"></i> +91 7007980185</li>
+            <li><i class="fa fa-map-marker"></i> New Delhi, India</li>
+          </ul>
+        </div>
+      </div>
+      
+      <!-- Bottom bar with copyright and social links -->
+      <div class="footer-bottom">
+        <div class="footer-bottom-container">
+          <div class="copyright-text">
+            &copy; 2026 Online Healthcare. All rights reserved. Redesigned by <a href="https://github.com/SpyderAnkit" target="_blank">github/SpyderAnkit</a>.
+          </div>
+          <div class="footer-social-icons">
+            <a href="https://github.com/SpyderAnkit" class="generic-anchor" target="_blank" title="Github"><i class="fa fa-github"></i></a>
+            <a href="https://www.instagram.com/ankittiwariat301" class="generic-anchor" target="_blank" title="Instagram"><i class="fa fa-instagram"></i></a>
+            <a href="mailto:ankittiwaritt301@gmail.com" class="generic-anchor" target="_blank" title="Gmail"><i class="fa fa-envelope"></i></a>
+            <a href="https://www.linkedin.com/in/ankit-tiwari-04a26b337/" class="generic-anchor" target="_blank" title="LinkedIn"><i class="fa fa-linkedin"></i></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="symptom-checker.js"></script>
+  </body>
+</html>
